@@ -1,5 +1,9 @@
 # tidyepidemio (development version)
 
+* Installation instructions now recommend r-universe binaries, so Rtools,
+  Xcode and a compiler are not needed, and there is a new Installation and
+  troubleshooting article.
+
 * New tools for outbreak analytics, following current best practice:
   - `epi_delay_dist()` fits lognormal, gamma and Weibull delay
     distributions (incubation period, onset to report, onset to death,
