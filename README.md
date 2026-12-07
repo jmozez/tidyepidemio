@@ -60,8 +60,7 @@ install.packages(
 )
 ```
 
-Listing both repositories means every dependency (including heavy ones such
-as `sf` or `terra`) also arrives as a binary. Binaries are built for the
+Listing both repositories means every dependency also arrives as a binary. Binaries are built for the
 current R release and the one before it, so update R first if you are
 more than a release behind. If anything goes wrong, see
 [Installation and troubleshooting](https://tidyepidemio.in4metrix.dev/articles/installation.html).
