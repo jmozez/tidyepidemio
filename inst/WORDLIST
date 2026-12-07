@@ -33,6 +33,7 @@ estimands
 exchangeability
 Feuer
 gammopathy
+gfortran
 ggplot
 github
 Haenszel
@@ -93,6 +94,8 @@ Rowwise
 roxygen
 Roxygen
 rsample
+RStudio
+Rtools
 runnable
 SaTScan
 schemas
@@ -127,6 +130,7 @@ unstabilized
 Unstabilized
 vctrs
 VignetteBuilder
+Xcode
 Youden's
 Akhmetzhanov
 al
