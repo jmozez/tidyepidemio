@@ -49,10 +49,28 @@ checked against established reference implementations (see
 
 ## Installation
 
+The quickest and most reliable way to install `tidyepidemio` is from r-universe,
+which serves ready-made binaries for Windows and macOS. You do not need
+Rtools, Xcode or a compiler:
+
 ``` r
-# install.packages("remotes")
-remotes::install_github("jmozez/tidyepidemio")
+install.packages(
+  "tidyepidemio",
+  repos = c("https://jmozez.r-universe.dev", "https://cloud.r-project.org")
+)
 ```
+
+Listing both repositories means every dependency also arrives as a binary. Binaries are built for the
+current R release and the one before it, so update R first if you are
+more than a release behind. If anything goes wrong, see
+[Installation and troubleshooting](https://tidyepidemio.in4metrix.dev/articles/installation.html).
+
+**For developers only:** installing from GitHub with
+`pak::pak("jmozez/tidyepidemio")` or `remotes::install_github("jmozez/tidyepidemio")`
+builds from source. On Windows that needs
+[Rtools](https://cran.r-project.org/bin/windows/Rtools/), and on macOS it
+needs the Xcode command-line tools (and gfortran for some packages). Most
+users should use the r-universe line above instead.
 
 ## A tour with real data
 
@@ -282,6 +300,16 @@ With the [tidyvisor](https://tidyvisor.in4metrix.dev/) package installed,
 results of tidyepidemio, as it does for community ecology (tidydiversity) and spatial ecology
 (tidymapr). The same advice is available here through `tep_advise()` and
 `tep_interpret()`; tidyepidemio does not need tidyvisor.
+
+To add tidyvisor and the companion packages, use the same r-universe
+repositories:
+
+``` r
+install.packages(
+  c("tidyvisor", "tidymapr", "tidydiversity"),
+  repos = c("https://jmozez.r-universe.dev", "https://cloud.r-project.org")
+)
+```
 
 | Ask | You get |
 |---|---|
