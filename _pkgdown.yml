@@ -45,9 +45,14 @@ repo:
 navbar:
   bg: dark
   structure:
-    left: [intro, articles, reference, news, ecosystem, search, github]
+    left: [intro, install, articles, reference, news, ecosystem, search, github]
     right: []
   components:
+    install:
+      text: Install
+      icon: fa-download
+      aria-label: Installation and troubleshooting
+      href: articles/installation.html
     github:
       icon: fa-github
       aria-label: Source code on GitHub
@@ -95,6 +100,7 @@ articles:
     navbar: ~
     contents:
       - tidyepidemio
+      - articles/installation
   - title: Worked analyses on real data
     navbar: Worked analyses
     contents:
