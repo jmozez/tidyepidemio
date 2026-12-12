@@ -15,3 +15,4 @@
 ^vignettes/articles$
 ^vercel\.json$
 ^\.vercelignore$
+^CITATION\.cff$
