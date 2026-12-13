@@ -1,4 +1,4 @@
-# tidyepidemio (development version)
+# tidyepidemio 1.3.0
 
 * Installation instructions now recommend r-universe binaries, so Rtools,
   Xcode and a compiler are not needed, and there is a new Installation and
