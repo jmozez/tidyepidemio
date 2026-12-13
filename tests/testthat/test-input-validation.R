@@ -64,5 +64,9 @@ test_that("adjusted models validate weights, clusters, modifiers and splines", {
   expect_error(epi_adjusted_odds_ratio(transform(d, m = "a"), e, y, modifier = m), "between 2 and 10")
   expect_error(epi_adjusted_odds_ratio(transform(d, k = rep(1:2, 100)), e, y, adjust = k, nonlinear = k), "five")
   sep <- data.frame(e = rep(0:1, each = 20), y = rep(0:1, each = 20))
-  expect_warning(tryCatch(epi_adjusted_odds_ratio(sep, e, y), error = function(err) warning(conditionMessage(err))))
+  # Perfect separation: the fit warns (and may also fail); either way the user is told
+  w <- testthat::capture_warnings(
+    tryCatch(epi_adjusted_odds_ratio(sep, e, y), error = function(err) warning(conditionMessage(err)))
+  )
+  expect_gt(length(w), 0)
 })
